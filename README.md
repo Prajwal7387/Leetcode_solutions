@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1288-remove-covered-intervals) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1710-maximum-units-on-a-truck](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
 |  |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0895-maximum-frequency-stack](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0895-maximum-frequency-stack) |
 | [1172-dinner-plate-stacks](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1172-dinner-plate-stacks) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 ## Math
 |  |
 | ------- |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 ## Simulation
 |  |
 | ------- |
