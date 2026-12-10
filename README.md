@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1288-remove-covered-intervals) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1710-maximum-units-on-a-truck](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [2295-replace-elements-in-an-array](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0895-maximum-frequency-stack](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0895-maximum-frequency-stack) |
 | [1172-dinner-plate-stacks](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1172-dinner-plate-stacks) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 ## Math
 |  |
@@ -465,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0067-add-binary) |
+| [2295-replace-elements-in-an-array](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
