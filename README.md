@@ -708,4 +708,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
