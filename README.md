@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3983-subsequence-after-one-replacement) |
