@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1288-remove-covered-intervals) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1710-maximum-units-on-a-truck](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [1992-find-all-groups-of-farmland](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
@@ -423,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1192-critical-connections-in-a-network](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3310-remove-methods-from-project) |
 ## Binary Search Tree
 |  |
@@ -530,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3310-remove-methods-from-project) |
 ## Counting
 |  |
@@ -578,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0994-rotting-oranges](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0994-rotting-oranges) |
+| [1992-find-all-groups-of-farmland](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Monotonic Stack
 |  |
