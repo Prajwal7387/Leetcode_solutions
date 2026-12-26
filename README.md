@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0509-fibonacci-number](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1137-n-th-tribonacci-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 ## Tree
 |  |
 | ------- |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [1192-critical-connections-in-a-network](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -540,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0322-coin-change](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0994-rotting-oranges](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Prajwal7387/Leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
